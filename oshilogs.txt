@@ -12,43 +12,53 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Revida =====
-[1]Revida      |18:57:13 | 01-12-2026| login OK @revidachandrika | score=3880 rank=1704
-[1]Revida      |18:57:13 | 01-12-2026| serverTime=2026-12-01T18:57:13.000Z local=2026-12-01T18:57:13.752Z
+[1]Revida      |00:08:41 | 03-12-2026| login OK @revidachandrika | score=3940 rank=1601
+[1]Revida      |00:08:41 | 03-12-2026| serverTime=2026-12-03T00:08:40.000Z local=2026-12-03T00:08:41.102Z
 --> [1]Revida menjalankan: Claim Daily
-[1]Revida      |18:57:15 | 01-12-2026| daily: OK +10 poin score=3890
---> [1]Revida menjalankan: Auto All Tasks (5 pending)
-[1]Revida      |18:57:16 | 01-12-2026| [1/5] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/revidachandrika/status/2127838836535336466
-[1]Revida      |18:57:16 | 01-12-2026| delay 10s...
-[1]Revida      |18:57:28 | 01-12-2026| [2/5] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/revidachandrika/status/2127839043630942525
-[1]Revida      |18:57:28 | 01-12-2026| delay 10s...
-[1]Revida      |18:57:40 | 01-12-2026| [3/5] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/revidachandrika/status/2127839068482290586
-[1]Revida      |18:57:40 | 01-12-2026| delay 10s...
-[1]Revida      |18:57:51 | 01-12-2026| [4/5] 8d0673cc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/revidachandrika/status/2127839100653163999
-[1]Revida      |18:57:51 | 01-12-2026| delay 10s...
-[1]Revida      |18:58:03 | 01-12-2026| [5/5] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/revidachandrika/status/2127839111221435454
-[1]Revida      |18:58:03 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Revida      |18:58:04 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/revidachandrika/status/2127839315596955497
+[1]Revida      |00:08:42 | 03-12-2026| daily: OK +10 poin score=3950
+--> [1]Revida menjalankan: Auto All Tasks (10 pending)
+[1]Revida      |00:08:44 | 03-12-2026| [1/10] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/revidachandrika/status/2128279696125016883
+[1]Revida      |00:08:44 | 03-12-2026| delay 10s...
+[1]Revida      |00:08:56 | 03-12-2026| [2/10] 19e0cd6e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/revidachandrika/status/2128279837145621980
+[1]Revida      |00:08:56 | 03-12-2026| delay 10s...
+[1]Revida      |00:09:08 | 03-12-2026| [3/10] d0bee7be (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/revidachandrika/status/2128280033252047450
+[1]Revida      |00:09:08 | 03-12-2026| delay 10s...
+[1]Revida      |00:09:19 | 03-12-2026| [4/10] 4dbb399e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/revidachandrika/status/2128279956998658571
+[1]Revida      |00:09:19 | 03-12-2026| delay 10s...
+[1]Revida      |00:09:31 | 03-12-2026| [5/10] 29889954 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/revidachandrika/status/2128279914036635575
+[1]Revida      |00:09:31 | 03-12-2026| delay 10s...
+[1]Revida      |00:09:42 | 03-12-2026| [6/10] ff371c30 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/revidachandrika/status/2128279912012841787
+[1]Revida      |00:09:42 | 03-12-2026| delay 10s...
+[1]Revida      |00:09:54 | 03-12-2026| [7/10] a885951c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/revidachandrika/status/2128280132542834059
+[1]Revida      |00:09:54 | 03-12-2026| delay 10s...
+[1]Revida      |00:10:06 | 03-12-2026| [8/10] 00f2659d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/revidachandrika/status/2128279976515374401
+[1]Revida      |00:10:06 | 03-12-2026| delay 10s...
+[1]Revida      |00:10:17 | 03-12-2026| [9/10] dffe85e8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/revidachandrika/status/2128280234551951276
+[1]Revida      |00:10:17 | 03-12-2026| delay 10s...
+[1]Revida      |00:10:28 | 03-12-2026| [10/10] 38886cc5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/revidachandrika/status/2128280303121728909
+[1]Revida      |00:10:28 | 03-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Revida      |00:10:30 | 03-12-2026| [1/1] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128198907155145 | proof=https://x.com/revidachandrika/status/2128280371992534855
 --> [1]Revida menjalankan: Watch Anime
-[1]Revida      |18:58:05 | 01-12-2026| watch: semua video sudah completed
+[1]Revida      |00:10:30 | 03-12-2026| watch: semua video sudah completed
 --> [1]Revida menjalankan: Read Article
-[1]Revida      |18:58:06 | 01-12-2026| news: 35/35 artikel selesai dibaca
-[1]Revida      |18:58:07 | 01-12-2026| mint eligibility: {"userId":"1780951410387095552","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@reviidaa","status":"submitted","revision":"d9c02bbb-9fc6-4ad3-a1a8-8cc64d815279"
-[1]Revida      |18:58:07 | 01-12-2026| news: semua artikel sudah dibaca
+[1]Revida      |00:10:31 | 03-12-2026| news: 35/35 artikel selesai dibaca
+[1]Revida      |00:10:32 | 03-12-2026| mint eligibility: {"userId":"1780951410387095552","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@reviidaa","status":"submitted","revision":"d9c02bbb-9fc6-4ad3-a1a8-8cc64d815279"
+[1]Revida      |00:10:32 | 03-12-2026| news: semua artikel sudah dibaca
 --> [1]Revida menjalankan: Quiz Anime
 --> [1]Revida menjalankan: Music Missions (realtime, bisa lama!)
-[1]Revida      |18:58:09 | 01-12-2026| music: kedua misi sudah tercapai, stop
-[1]Revida      |18:58:09 | 01-12-2026| mission music-listens-10: sudah diklaim
-[1]Revida      |18:58:09 | 01-12-2026| mission music-minutes-30: sudah diklaim
-[1]Revida      |18:58:09 | 01-12-2026| mission anime-completed-3: sudah diklaim
+[1]Revida      |00:10:34 | 03-12-2026| music: kedua misi sudah tercapai, stop
+[1]Revida      |00:10:34 | 03-12-2026| mission music-listens-10: sudah diklaim
+[1]Revida      |00:10:34 | 03-12-2026| mission music-minutes-30: sudah diklaim
+[1]Revida      |00:10:34 | 03-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Revida menjalankan: Claim Missions
-[1]Revida      |18:58:10 | 01-12-2026| mission music-listens-10: sudah diklaim
-[1]Revida      |18:58:10 | 01-12-2026| mission music-minutes-30: sudah diklaim
-[1]Revida      |18:58:10 | 01-12-2026| mission anime-completed-3: sudah diklaim
+[1]Revida      |00:10:34 | 03-12-2026| mission music-listens-10: sudah diklaim
+[1]Revida      |00:10:34 | 03-12-2026| mission music-minutes-30: sudah diklaim
+[1]Revida      |00:10:34 | 03-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Revida menjalankan: Check Eligibility
 
 --- eligibility [1]Revida ---
-  @revidachandrika | score=3880 rank=1704
-  tasks    [###############-----] 17/22
+  @revidachandrika | score=3940 rank=1601
+  tasks    [##########----------] 11/21
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -59,17 +69,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Revida menjalankan: Read Manga
-[1]Revida      |18:58:13 | 01-12-2026| manga: 0/13 chapter belum completed
+[1]Revida      |00:10:37 | 03-12-2026| manga: 0/13 chapter belum completed
 --> [1]Revida menjalankan: Get Gift
-[1]Revida      |18:58:15 | 01-12-2026| gift: 3/12 belum diterima
-[1]Revida      |18:58:16 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Revida      |18:58:18 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Revida      |18:58:21 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Revida      |00:10:39 | 03-12-2026| gift: 3/12 belum diterima
+[1]Revida      |00:10:40 | 03-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Revida      |00:10:42 | 03-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Revida      |00:10:45 | 03-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Revida menjalankan: Setup Profile
-[1]Revida      |18:58:24 | 01-12-2026| profile: bio="https://x.com/revidachandrika" fav=kagura rewardAt=1791708963
-[1]Revida      |18:58:24 | 01-12-2026| profile: bonus sudah diklaim, skip
+[1]Revida      |00:10:47 | 03-12-2026| profile: bio="https://x.com/revidachandrika" fav=kagura rewardAt=1791708963
+[1]Revida      |00:10:47 | 03-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Revida menjalankan: Bind Wallet
-[1]Revida      |18:58:24 | 01-12-2026| wallet: sudah terikat 68QbnxprdE... (solana)
+[1]Revida      |00:10:48 | 03-12-2026| wallet: sudah terikat 68QbnxprdE... (solana)
 
 == RINGKASAN ==
-- Revida: daily=claimed | tasks OK 6/6 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Revida: daily=claimed | tasks OK 11/11 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
